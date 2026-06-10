@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Calley Teams Suite">
+    <test name="Full Setup Tests">
+        <classes>
+            <class name="com.calley.RegistrationTest"/>
+            <class name="com.calley.FullSetupTest"/>
+        </classes>
+    </test>
+</suite>
